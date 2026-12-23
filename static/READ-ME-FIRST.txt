@@ -1,0 +1,1 @@
+Put the old site's wp-content/uploads folder in here before launch. See README.md.
