@@ -32,6 +32,7 @@ LEADER calls open and close by themselves on the dates in `calls.json`. To see a
 - **Copy the documents.** PDFs and Word files still sit on the current oileain.ie. Copy the old site's `wp-content/uploads` folder into `static/wp-content/uploads` and rebuild. Every document link then keeps working. If the domain is switched first, those links break.
 - Have a fluent speaker check the Irish: `Irish-to-check.md`.
 - Confirm the island positions on the map, which are approximate.
+- Replace or add photos. The homepage photo of Inis Oírr came from the old site and is only 960 pixels wide. Put a new one at `src/assets/inis-oirr.webp`.
 - Set `DRAFT=false` in `build.mjs`, rebuild, then set the domain in Settings, Pages.
 
 ## Credits

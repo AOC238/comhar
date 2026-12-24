@@ -18,30 +18,31 @@ New, shortened or translated Irish in this draft, for a fluent speaker to check 
 | Foilseacháin | Publications |
 | Fúinn | About |
 | Teagmháil | Contact |
-| Cuardach | Search |
-| Ag obair le pobail na n-oileán | Working with island communities |
-| Cuireann Comhar na nOileán maoiniú, obair agus tacaíocht ar fáil do na hoileáin amach ó chósta na hÉireann agus do na Trí Leithinis in Iarthar Chorcaí. | Comhar na nOileán brings funding, work and support to the islands off the coast of Ireland and to the Three Peninsulas in West Cork. |
-| Maoiniú LEADER | LEADER funding |
-| Labhair linn | Talk to us |
-| Chun foirm Léirithe Spéise a fháil, glaoigh ar | For an Expression of Interest form, call |
-| nó scríobh chuig | or email |
-| Cad atá uait? | What do you need? |
-| Inis dúinn faoi do thionscadal nó faoi do chás. Cuirfimid ar an mbóthar ceart thú. | Tell us about your project or your situation. We’ll point you to the right programme. |
-| Maoiniú do thionscadal | Funding for a project |
-| Do choistí pobail, comharchumainn, fiontair phobail agus daoine aonair. | For community groups, co-operatives, community enterprises and individuals. |
-| Obair pháirtaimseartha d’fheirmeoirí agus d’iascairí | Part-time work for farmers and fishers |
+| Cuardaigh | Search |
+| An Chuideachta Forbartha Áitiúil do na hoileáin amach ó chósta na hÉireann | The Local Development Company for Ireland’s offshore islands |
+| Tacaíonn Comhar na nOileán CTR le pobail 29 oileán chónaithe, agus leis na Trí Leithinis in Iarthar Chorcaí, trí LEADER, SICAP, an Scéim Shóisialta Tuaithe agus cláir eile. Tá ár n-oifig ar Inis Oírr. | Comhar na nOileán CTR supports the communities of 29 inhabited islands, and the Three Peninsulas in West Cork, through LEADER, SICAP, the Rural Social Scheme and other programmes. Our office is on Inis Oírr. |
+| Maoiniú agus cláir | Funding and programmes |
+| Déan teagmháil leis an oifig | Contact the office |
+| Sprioc-ghlaonna LEADER | LEADER targeted calls |
+| Baile | Home |
+| Cláir | Programmes |
+| Clár | Programme |
+| Cad a chuireann sé ar fáil | What it provides |
+| Teagmháil | Contact |
+| Maoiniú do choistí pobail, comharchumainn, fiontair phobail agus daoine aonair. | Funding for community groups, co-operatives, community enterprises and individuals. |
+| Oifigigh forbartha, 099 75096 | Development officers, 099 75096 |
 | Scéim Shóisialta Tuaithe | Rural Social Scheme |
-| 19.5 uair sa tseachtain. Tá scéim phíolótach ann freisin do chónaitheoirí tuaithe atá 50 nó níos sine. | 19.5 hours a week. A pilot scheme is also open to rural residents aged 50 or over. |
-| Tacaíocht duit féin nó do do phobal | Support for you or your community |
-| Tacaíocht áitiúil i gcoinne na bochtaineachta agus an eisiaimh ar Oileáin na Gaillimhe agus Iarthar Chorcaí. | Local support to tackle poverty and exclusion on the Galway and West Cork islands. |
-| Maoiniú do shiúlóid ar do chuid talún | Funding for a walk on your land |
+| Obair pháirtaimseartha agus tacaíocht ioncaim d’fheirmeoirí agus d’iascairí. Tá scéim phíolótach ann do chónaitheoirí tuaithe atá 50 bliain d’aois nó níos sine. | Part-time work and income support for farmers and fishers. A pilot scheme is open to rural residents aged 50 or over. |
+| Máirín Ní Chonghaile, folíne 102 | Máirín Ní Chonghaile, ext. 102 |
+| Tacaíocht do dhaoine agus do phobail faoi mhíbhuntáiste ar Oileáin na Gaillimhe agus ar Oileáin Iarthar Chorcaí. | Support for disadvantaged people and communities on the Galway Islands and West Cork Islands. |
+| An oifig, 099 75096 | The office, 099 75096 |
 | An Scéim Siúlóide | Walks Scheme |
-| D’úinéirí agus d’úsáideoirí talún ar shiúlóidí ceadaithe. | For landowners and land users on approved walking routes. |
-| Bealach chun an oileáin | A way to get to an island |
-| Seirbhísí paisinéirí | Passenger services |
-| Báid, eitiltí agus an cábla-charr, oileán ar oileán. | Boats, flights and the cable car, island by island. |
-| 29 oileán, 2,961 duine | 29 islands, 2,961 people |
-| Is iad seo na hoileáin chónaithe a bhfreastalaímid orthu. Roghnaigh contae chun na hoileáin a fheiceáil, agus conas taisteal chucu. | These are the inhabited islands we serve. Choose a county to see its islands and how to travel to them. |
+| Maoiniú d’úinéirí agus d’úsáideoirí talún chun siúlóidí ceadaithe a fhorbairt agus a chothabháil. | Funding for landowners and land users to develop and maintain approved walking routes. |
+| Joe Ó Curraoin, folíne 100 | Joe Ó Curraoin, ext. 100 |
+| Gach clár agus tionscadal | All programmes and projects |
+| Na hoileáin | The islands |
+| Tá 2,961 duine ina gcónaí ar na 29 oileán seo, de réir Dhaonáireamh 2022. | 2,961 people live on these 29 islands, according to Census 2022. |
+| Daonra, báid agus suíomhanna gréasáin | Population, ferries and websites |
 | Léarscáil d’oileáin chónaithe na hÉireann. Tá an t-eolas céanna sa liosta. | Map of Ireland’s inhabited islands. The same information is in the list. |
 | Roghnaigh contae | Choose a county |
 | Oileán | Island |
@@ -51,34 +52,24 @@ New, shortened or translated Irish in this draft, for a fluent speaker to check 
 | Nuacht agus folúntais | News and vacancies |
 | Gach fógra | All notices |
 | Tuarascálacha | Reports |
-| Labhair linn | Talk to us |
-| Inis Oírr, áit a bhfuil ár n-oifig | Inis Oírr, where our office is based |
-| LEADER agus forbairt | LEADER and development |
-| Scéim Shóisialta Tuaithe | Rural Social Scheme |
-| Máirín Ní Chonghaile, folíne 102 | Máirín Ní Chonghaile, ext. 102 |
-| Siúlóidí agus áineas | Walks and recreation |
-| Joe Ó Curraoin, folíne 100 | Joe Ó Curraoin, ext. 100 |
-| Gach ball foirne | All staff |
 | Inis Oírr, Oileáin Árann, Co. na Gaillimhe, H91 D27X | Inis Oírr, Aran Islands, Co. Galway, H91 D27X |
 | Séanadh | Disclaimer |
+| Maoinithe ag | Funded by |
+| Léarscáil | Map |
 | Fís, misean agus luachanna | Vision, mission and values |
 | Baill an Bhoird | Board members |
 | Iarchláir | Previous programmes |
 | Cláir | Programmes |
-| Maoiniú chun fiontar nó tionscadal pobail a thosú, nó chun feabhas a chur ar cheann atá ann cheana, ar na hoileáin agus sna Trí Leithinis. | Funding to start a business or community project, or to improve one you already run, on the islands and the Three Peninsulas. |
-| Iarr foirm Léirithe Spéise | Ask for an Expression of Interest form |
-| Cé atá in ann iarratas a dhéanamh? | Who can apply? |
+| Maoiniú chun fiontar nó tionscadal pobail a fhorbairt nó a fheabhsú ar na hoileáin agus sna Trí Leithinis. | Funding to develop or improve a business or community project on the islands and the Three Peninsulas. |
+| Iarr foirm Léirithe Spéise le ríomhphost | Request an Expression of Interest form by email |
+| Cé atá incháilithe | Who can apply |
+| Tá an clár oscailte do na grúpaí seo ar Oileáin Dhún na nGall, Mhaigh Eo, na Gaillimhe agus Chorcaí, agus sna Trí Leithinis: | The programme is open to the following on the Donegal, Mayo, Galway and Cork Islands and the Three Peninsulas: |
 | Coistí pobail | Community groups |
 | Comharchumainn | Co-operatives |
 | Fiontair phobail | Community enterprises |
 | Daoine aonair atá ag forbairt fiontair nó tionscadail | Individuals developing an enterprise or project |
-| Cá háit? | Where? |
-| Oileáin Dhún na nGall | Donegal Islands |
-| Oileáin Mhaigh Eo | Mayo Islands |
-| Oileáin na Gaillimhe | Galway Islands |
-| Oileáin Chorcaí agus na Trí Leithinis | Cork Islands and the Three Peninsulas |
-| Cad is féidir a mhaoiniú? | What can be funded? |
-| Tá trí théama ag an gclár. Is as sprioc-ghlaonna a foilsíodh cheana na samplaí thíos; léigh téarmaí gach glao nua sula ndéanann tú iarratas. | The programme has three themes. The examples come from calls already published, so read the terms of each new call before you apply. |
+| Téamaí maoinithe | Funding themes |
+| Is as sprioc-ghlaonna a foilsíodh cheana na samplaí thíos. Tá téarmaí dá chuid féin ag gach glao nua. | The examples below are from calls already published. Each new call has its own terms. |
 | Forbairt Eacnamaíoch agus Cruthú Post | Economic Development and Job Creation |
 | An Geilleagar Glas | The Green Economy |
 | Éagsúlú Talmhaíochta | Agricultural Diversification |
@@ -101,13 +92,14 @@ New, shortened or translated Irish in this draft, for a fluent speaker to check 
 | Acmhainn Athraithe Aeráide a Thógáil | Climate Change Capacity Building |
 | Maolú agus Oiriúnú don Athrú Aeráide | Climate Change Mitigation and Adaptation |
 | Fuinneamh in-athnuaite, insliú, luchtú feithiclí leictreacha, cosaint an chósta | Renewable energy, insulation, electric vehicle charging, coastal protection |
-| Conas a oibríonn sprioc-ghlao | How a targeted call works |
-| Seol isteach Léiriú Spéise | Send an Expression of Interest |
-| Iarr an fhoirm orainn agus seol ar ais í roimh an spriocdháta. | Ask us for the form and return it before the closing date. |
-| Faigh amach an bhfuil tú incháilithe | Find out if you’re eligible |
-| Sna glaonna is déanaí, fuair iarratasóirí scéala laistigh de cheithre seachtaine tar éis an spriocdháta. | In the most recent calls, applicants heard back within four weeks of the closing date. |
-| Déan iarratas iomlán | Make a full application |
-| Má tá tú incháilithe, tabharfar cuireadh duit iarratas iomlán a dhéanamh faoin dara spriocdháta. | If you’re eligible, you’ll be invited to make a full application by a second closing date. |
+| Iarratas a dhéanamh | How to apply |
+| Osclaítear maoiniú trí sprioc-ghlaonna, téama amháin agus grúpa oileán amháin ag an am. Tá trí chéim ann. | Funding opens through targeted calls, each for a particular theme and group of islands. There are three steps. |
+| Léiriú Spéise | Expression of Interest |
+| Iarr an fhoirm ar an oifig agus seol ar ais í roimh an spriocdháta. | Request the form from our office and return it before the closing date. |
+| Seiceáil incháilitheachta | Eligibility check |
+| Sna glaonna is déanaí, cuireadh in iúl d’iarratasóirí laistigh de cheithre seachtaine tar éis an spriocdháta an raibh a dtionscadal incháilithe. | In the most recent calls, applicants were told within four weeks of the closing date whether their project was eligible. |
+| Iarratas iomlán | Full application |
+| Tugtar cuireadh d’iarratasóirí incháilithe iarratas iomlán a dhéanamh faoin dara spriocdháta. | Eligible applicants are invited to make a full application by a second closing date. |
 | Sprioc-ghlaonna | Targeted calls |
 | Glao | Call |
 | Stádas | Status |
@@ -115,8 +107,8 @@ New, shortened or translated Irish in this draft, for a fluent speaker to check 
 | Iarratas iomlán | Full application due |
 | Buiséad | Budget |
 | Deontas | Grant |
-| Ceist agat faoi thionscadal? | Have a question about a project? |
-| Labhair linn sula dtosaíonn tú ar an bhfoirm. | Talk to us before you start the form. |
+| Oifigigh Forbartha | Development Officers |
+| Labhair le hoifigeach forbartha sula dtosaíonn tú ar an bhfoirm. | Please speak to a development officer before you start the form. |
 
 ## Funding and Programmes
 
