@@ -127,11 +127,11 @@ ${DRAFT?`<div class="draft"><div class="wrap"><p>${t.draft}</p></div></div>`:''}
 <header class="wrap head"><a class="brand" href="${P('home')}"><img src="${up}assets/emblem.svg" alt="" width="62" height="62"><span>Comhar na<br>nOileán CTR</span></a>
 <button class="menu" type="button" aria-expanded="false" aria-controls="nav">${t.menu}</button>
 <a class="lang" href="${P(key,o)}" lang="${o}" hreflang="${o}">${t.other}</a>
-<nav class="nav" id="nav" aria-label="${t.navL}"><ul>${nav.map(([h,c],i)=>`<li><a href="${h}"${c?' aria-current="page"':''}>${t.nav[i]}</a></li>`).join('')}</ul></nav></header>
+<nav class="nav" id="nav" aria-label="${t.navL}"><ul>${nav.map(([h,c],i)=>`<li${i===6?' class="srch"':''}><a href="${h}"${c?' aria-current="page"':''}>${t.nav[i]}</a></li>`).join('')}</ul></nav></header>
 <main id="main">${relink(body({up,P}),P)}</main>
 ${wave1('foot-wave','#00527f')}
 <footer><div class="wrap fg"><div><strong>Comhar na nOileán CTR</strong><p>${t.addr}</p><p><a href="tel:+3539975096">099 75096</a><br><a href="mailto:fios@oileain.ie">fios@oileain.ie</a></p>${fish}</div>
-<ul><li><a href="${P('board')}">${t.board}</a></li><li><a href="${P('about')}">${t.vis}</a></li><li><a href="${P('archive')}">${t.arch}</a></li><li><a href="${P('disclaimer')}">${t.disc}</a></li></ul>
+<ul><li><a href="${P('board')}">${t.board}</a></li><li><a href="${P('about')}">${t.vis}</a></li><li><a href="${P('archive')}">${t.arch}</a></li><li><a href="${P('disclaimer')}">${t.disc}</a></li><li><a href="${P('search')}">${t.nav[6]}</a></li></ul>
 <div><p><a href="https://www.facebook.com/comharnanoilean">Facebook</a><br><a href="https://www.instagram.com/comharnanoilean">Instagram</a></p><p>${t.reg}</p></div></div></footer>
 <script type="application/json" id="calls-data">${JSON.stringify(js).replace(/</g,'\\u003c')}</script><script src="${up}main.js" defer></script>${extra}</body></html>`;
 }
