@@ -95,7 +95,7 @@ section{padding-block:clamp(52px,7vw,100px)}
 .tabs button:hover{background:#fff}
 .tabs button[aria-pressed=true]{background:var(--deep);color:#fff}
 .county h3{margin:20px 0 4px}
-.js .county h3{display:none}
+.tabbed .county h3{display:none}
 .county table{width:100%;border-collapse:collapse}
 .county th,.county td{text-align:left;padding:9px 10px 9px 0;border-top:1px solid var(--line);vertical-align:baseline;font-weight:400}
 .county thead th{font-weight:500;color:var(--soft);font-size:1rem;border:0;padding-block:4px}
@@ -140,7 +140,7 @@ footer a{color:#fff}
 .fg{display:grid;grid-template-columns:1.6fr 1fr 1fr;gap:32px 56px}
 .fg strong{font:700 1.6rem/1.1 var(--serif);display:block;margin-bottom:.4em}
 .fg ul{list-style:none;margin:0;padding:0}.fg li a{display:inline-block;padding:4px 0}
-.fish{width:92px;margin-top:22px}
+.flogo{display:flex;gap:20px;align-items:flex-start}.flogo img{width:84px;height:84px;flex:none;padding:3px;background:#fff;border-radius:50%}
 .fg p{margin-bottom:.6em}
 
 /* Programme page */

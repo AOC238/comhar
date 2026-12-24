@@ -56,6 +56,7 @@ function start(){
     dots.forEach(d=>{d.onclick=()=>{pick(d.dataset.c);hi(d.dataset.id)};d.onmouseenter=()=>hi(d.dataset.id);d.onmouseleave=()=>hi()});
     map.querySelectorAll('.reg').forEach(r=>r.onclick=()=>pick(r.dataset.c));
     document.querySelectorAll('.county tbody tr').forEach(r=>{r.onmouseenter=()=>hi(r.dataset.id);r.onmouseleave=()=>hi();r.onfocus=()=>hi(r.dataset.id)});
+    document.querySelector('.isl-grid').classList.add('tabbed');
     document.querySelector('.tabs').hidden=false;
     pick('g');
   }

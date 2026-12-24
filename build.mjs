@@ -1,9 +1,12 @@
 // Builds the site into /docs. Run: node build.mjs   (no packages to install)
 import fs from 'node:fs';
+import {createHash} from 'node:crypto';
 import {PAGES,LINES,CASES,SLI} from './content/pages.mjs';
 import {loadArchive} from './archive.mjs';
 const J=f=>JSON.parse(fs.readFileSync(`content/${f}.json`,'utf8'));
 const calls=J('calls'),news=J('news'),reports=J('reports'),islands=J('islands'),map=J('map');
+// A short fingerprint added to the style and script addresses, so browsers never mix an old copy with a new page
+const VER=createHash('sha1').update(fs.readFileSync('src/style.css')).update(fs.readFileSync('src/main.js')).digest('hex').slice(0,8);
 const LIVE='https://oileain.ie';
 const DRAFT=true;            // set to false at launch: removes the draft banner and lets search engines in
 const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
@@ -104,7 +107,6 @@ const scene=`<svg class="scene" viewBox="0 0 1600 520" preserveAspectRatio="xMax
 </svg>`;
 const waves=`<svg class="waves" viewBox="0 0 1600 140" preserveAspectRatio="none" aria-hidden="true"><path fill="#fff" d="M0 22C260-12 480 6 800 40S1330 78 1600 34V52C1330 96 1120 92 800 58S260 6 0 40ZM0 66C260 32 480 50 800 84S1330 122 1600 78V96C1330 140 1120 136 800 102S260 50 0 84ZM0 108C260 74 480 92 800 122S1330 150 1600 118V141H0Z"/></svg>`;
 const wave1=(cls,fill)=>`<svg class="${cls}" viewBox="0 0 1600 90" preserveAspectRatio="none" aria-hidden="true"><path fill="${fill}" d="M0 40C260 0 500 10 800 44S1340 84 1600 36V91H0Z"/></svg>`;
-const fish=`<svg class="fish" viewBox="0 0 92 28" aria-hidden="true"><path fill="#fff" d="M2 2C8 5 12 8 16 11C30 4 60 0 84 8C89 10 91 13 90 15C84 24 46 28 16 17C12 20 9 23 5 26C7 21 8 18 8 14S6 6 2 2Z"/><circle cx="77" cy="13" r="3.4" fill="#00527f"/></svg>`;
 
 function shell(l,key,body,o1={}){
   const {title:pt,desc:pd,extra='',section=key}=o1;
@@ -121,7 +123,7 @@ function shell(l,key,body,o1={}){
 <link rel="alternate" hreflang="${o}" href="${P(key,o)}"><link rel="alternate" hreflang="${l}" href="${P(key)}">
 <link rel="icon" href="${up}favicon.ico" sizes="32x32"><link rel="icon" href="${up}assets/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="${up}assets/apple-touch-icon.png"><link rel="manifest" href="${up}site.webmanifest"><meta name="theme-color" content="#00527f">
 <meta property="og:title" content="${title}"><meta property="og:description" content="${desc}"><meta property="og:type" content="website">
-<link rel="preload" href="${up}fonts/alegreya.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${up}style.css"></head>
+<link rel="preload" href="${up}fonts/alegreya.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${up}style.css?v=${VER}"></head>
 <body><a class="skip" href="#main">${t.skip}</a>
 ${DRAFT?`<div class="draft"><div class="wrap"><p>${t.draft}</p></div></div>`:''}
 <header class="wrap head"><a class="brand" href="${P('home')}"><img src="${up}assets/emblem.svg" alt="" width="62" height="62"><span>Comhar na<br>nOileán CTR</span></a>
@@ -130,10 +132,10 @@ ${DRAFT?`<div class="draft"><div class="wrap"><p>${t.draft}</p></div></div>`:''}
 <nav class="nav" id="nav" aria-label="${t.navL}"><ul>${nav.map(([h,c],i)=>`<li${i===6?' class="srch"':''}><a href="${h}"${c?' aria-current="page"':''}>${t.nav[i]}</a></li>`).join('')}</ul></nav></header>
 <main id="main">${relink(body({up,P}),P)}</main>
 ${wave1('foot-wave','#00527f')}
-<footer><div class="wrap fg"><div><strong>Comhar na nOileán CTR</strong><p>${t.addr}</p><p><a href="tel:+3539975096">099 75096</a><br><a href="mailto:fios@oileain.ie">fios@oileain.ie</a></p>${fish}</div>
+<footer><div class="wrap fg"><div class="flogo"><img src="${up}assets/emblem.svg" alt="" width="84" height="84"><div><strong>Comhar na nOileán CTR</strong><p>${t.addr}</p><p><a href="tel:+3539975096">099 75096</a><br><a href="mailto:fios@oileain.ie">fios@oileain.ie</a></p></div></div>
 <ul><li><a href="${P('board')}">${t.board}</a></li><li><a href="${P('about')}">${t.vis}</a></li><li><a href="${P('archive')}">${t.arch}</a></li><li><a href="${P('disclaimer')}">${t.disc}</a></li><li><a href="${P('search')}">${t.nav[6]}</a></li></ul>
 <div><p><a href="https://www.facebook.com/comharnanoilean">Facebook</a><br><a href="https://www.instagram.com/comharnanoilean">Instagram</a></p><p>${t.reg}</p></div></div></footer>
-<script type="application/json" id="calls-data">${JSON.stringify(js).replace(/</g,'\\u003c')}</script><script src="${up}main.js" defer></script>${extra}</body></html>`;
+<script type="application/json" id="calls-data">${JSON.stringify(js).replace(/</g,'\\u003c')}</script><script src="${up}main.js?v=${VER}" defer></script>${extra}</body></html>`;
 }
 const logos=(l,up)=>`<img src="${up}assets/ireland2040.webp" width="800" height="250" alt="${l==='ga'?'Rialtas na hÉireann, Tionscadal Éireann 2040. Arna chomhchistiú ag an Roinn Forbartha Tuaithe agus Pobail agus Gaeltachta':'Government of Ireland, Project Ireland 2040. Co-funded by the Department of Rural and Community Development and the Gaeltacht'}"><img src="${up}assets/orf.webp" width="500" height="279" alt="${l==='ga'?'Ár dTodhchaí Tuaithe':'Our Rural Future'}"><img class="eu" src="${up}assets/eu.webp" width="800" height="203" alt="${l==='ga'?'Arna chomhchistiú ag an Aontas Eorpach':'Co-funded by the European Union'}">`;
 const contactLine=t=>`${t.form} <a href="tel:+3539975096">099&nbsp;75096</a> ${t.or} <a href="mailto:fios@oileain.ie">fios@oileain.ie</a>.`;
